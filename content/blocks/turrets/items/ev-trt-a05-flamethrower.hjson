@@ -1,0 +1,175 @@
+type: ItemTurret
+name: Flamethrower
+description: Fires a beam of intense heat in the direction it is facing, burning any enemies that pass through it.
+size: 3
+range: 88
+outlineColor: 17181C
+shootWarmupSpeed: 0.08
+minWarmup: 0.9
+warmupMaintainTime: 60
+shootSound: shootFlame
+shootSoundVolume: 0.5
+recoil: 0
+squareSprite: false
+researchCostMultiplier: 0.5
+loopSound: beamLustre
+loopSoundVolume: 0.8
+shootCone: 360
+smokeEffect: [
+  {
+    type: ParticleEffect
+    particles: 6
+    lifetime: 24
+    length: 6
+    cone: 160
+    sizeFrom: 2.2
+    sizeTo: 0
+    colorFrom: 8a8a8a
+    colorTo: 353535
+    offsetX: 0
+    offsetY: 0
+  }
+]
+
+rotate: true
+consumes: {
+  power: 0.1
+}
+shoot: {
+  type: ShootBarrel
+  firstShotDelay: 0.1
+  shots: 1
+  shotDelay: 0.1
+  barrels: [
+    0, 0, 0
+  ]
+}
+drawer: {
+  type: drawTurret
+  basePrefix: ev-bas-a01-base-
+  drawTurret: false
+  top: none
+  parts: [
+    {
+      type: RegionPart
+      mirror: false
+      suffix: -tank1
+      under: true
+      outline: true
+      progress: warmup
+      moveX: 1
+      moveY: 1
+    },
+    {
+      type: RegionPart
+      mirror: false
+      suffix: -tank2
+      under: true
+      outline: true
+      progress: warmup
+      moveX: -1
+      moveY: 1
+    }
+    {
+      type: RegionPart
+      mirror: false
+      suffix: -wing1
+      moveRot: 0
+      moveX: 1
+      moveY: 0
+      under: true
+      progress: warmup
+    },
+    {
+      type: RegionPart
+      mirror: false
+      suffix: -wing2
+      moveRot: 0
+      moveX: -1
+      moveY: 0
+      under: true
+      progress: warmup
+    },
+    {
+      type: RegionPart
+      mirror: false
+      suffix: -warm
+      colorTo: FF3B0050
+      color: FF3B0000
+      under: false
+      top: true
+      outline: true
+      progress: warmup
+      moveX: 0
+      moveY: 0
+    }
+  ]
+}
+
+shootX: 0
+shootY: 12
+rotateSpeed: 0
+
+ammoTypes: {
+  ev-a08-charcoal: {
+    type: ContinuousFlameBulletType
+    // speed: 8
+    // lifetime: 25
+    ammoMultiplier: 1
+    shake: 0.1
+    drawFlare: false
+    damageInterval: 1
+    damage: 10
+    length: 88
+    width: 3
+    pierce: true
+    pierceBuilding: true
+    pierceCap: 9
+    status: burning
+    statusDuration: 900
+    makeFire: true
+    incendChance: 0.4
+    incendSpread: 3
+    incendAmount: 1
+
+    shootEffect: shootSmallFlame
+    hitEffect: hitFlameSmall
+    despawnEffect: none
+
+    colors: [
+      ff9c5a55,
+      ff7a3a99,
+      ff5a1a,
+      ffffff
+    ]
+
+    hittable: false
+    keepVelocity: false
+  }
+}
+
+category: turret
+research: {
+  parent: ev-trt-a01-gear
+  objectives: [
+    {
+      type: SectorComplete
+      preset: 19s-01-rebirth
+    }
+    {
+      type: OnSector
+      preset: 19s-02-brood
+    }
+  ]
+}
+
+researchCost: [
+  ev-a01-dark-rock/600
+  ev-a04-iron/300
+  ev-a08-charcoal/100
+]
+
+requirements: [
+  ev-a01-dark-rock/200
+  ev-a04-iron/100
+]

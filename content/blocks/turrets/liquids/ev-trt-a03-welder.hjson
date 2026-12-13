@@ -1,0 +1,239 @@
+type: ContinuousLiquidTurret
+name: Welder
+description: Fires a dual beam—energized and heated with slag.
+size: 3
+heatRequirement: 6
+maxHeatEfficiency: 1.5
+category: turret
+liquidConsumed: 0.1
+targetInterval: 5
+targetUnderBlocks: false
+range: 176
+targetAir: true
+squareSprite: false
+outlineColor: 17181C
+
+hasPower: true
+
+consumes: {
+  power: 8.5
+}
+
+allowGas: true
+allowLiquid: true
+amount: 360
+
+loopSound: ev-welder-shoot
+shootSound: none
+loopSoundVolume: 0.6
+research: {
+   parent: ev-trt-a05-flamethrower
+   objectives: [
+    {
+      type: SectorComplete
+      preset: 19s-02-brood
+    }
+    {
+      type: OnSector
+      preset: 19s-03-thermal-basin
+    }
+  ]
+}
+researchCost: [
+      ev-a01-dark-rock/675
+      ev-a04-iron/1125
+      ev-a10-silicon/675
+      ev-a06-gold/225
+]
+
+requirements: [
+      ev-a01-dark-rock/75
+      ev-a04-iron/375
+      ev-a10-silicon/225
+      ev-a06-gold/75
+]
+
+
+drawer: {
+  type: drawTurret
+  basePrefix: ev-bas-a01-base-
+  drawTurret: false
+  top: none
+  parts: [
+    {
+      type: RegionPart
+      mirror: false
+      suffix: -bottom
+      under: true
+      progress: warmup
+    },
+    {
+      type: RegionPart
+      suffix: -liquid
+      under: true
+      color: ffffff00
+      colorTo: ffffff
+    },
+    {
+      type: RegionPart
+      mirror: false
+      suffix: -maw1
+      moveRot: -25
+      x: 4.55
+      y: 6.7
+      under: true
+      progress: warmup
+    },
+    {
+      type: RegionPart
+      mirror: false
+      suffix: -maw2
+      moveRot: 25
+      x: -4.55
+      y: 6.7
+      under: true
+      progress: warmup
+    },
+    {
+      type: RegionPart
+      mirror: false
+      suffix: -tank1
+      under: true
+      outline: true
+      progress: warmup
+      moveX: -1
+      moveY: 1
+    },
+    {
+      type: RegionPart
+      mirror: false
+      suffix: -tank2
+      under: true
+      outline: true
+      progress: warmup
+      moveX: 1
+      moveY: 1
+    }
+  ]
+}
+ammoTypes: {
+  slag: {
+    width: 2.5
+    shootY: 6
+    drawFlare: true
+    flareColor: FF9A29B3
+    hitColor: FFC280CC
+    type: ContinuousFlameBulletType
+    damage: 30
+    length: 176
+    knockback: 0
+    pierceCap: 3
+    bulletInterval: 30
+    intervalBullets: 1
+    lightColor: FFC280CC
+    despawnEffect: smokeCloud
+    colors: [
+    FF860080
+    FF9A29B3
+    FFAA4CCC
+    FFC280
+    ]
+    intervalBullet: {
+      type: BasicBulletType
+      speed: 2
+      damage: 20
+      lifetime: 120
+      homingPower: 8
+      homingRange: 80
+      width: 8
+      height: 10
+      trailLength: 8
+      trailWidth: 2
+      weaveScale: 13
+      weaveMag: 7.5
+      weaveRandom: true
+      frontColor: ffffff
+      backColor: FF9A29
+      trailColor: FF9A29
+      trailChance: -1
+      trailColor: FF9A29
+      trailWidth: 3
+      trailLength: 6
+      trailEffect: {
+      type: ParticleEffect
+      particles: 2
+      lifetime: 16
+      length: 3
+      cone: 25
+      sizeFrom: 2.0
+      sizeTo: 0.2
+      colorFrom: FF9A29
+      colorTo: FF9A29
+    }
+   }
+  }
+
+  ev-liq-05-liquid-rybek: {
+  width: 2.5
+  rangeChange: -88
+  drawFlare: true
+  flareColor: 71FF8680
+  shootY: 6
+  hitColor: 00DE1ECC
+  type: ContinuousFlameBulletType
+  damage: 60
+  length: 88
+  status: ev-status-gamma
+  statusDuration: 30
+  knockback: 0
+  pierceCap: 3
+  despawnEffect: smokeCloud
+  colors: [
+    71FF8680
+    71FF86B3
+    71FF86CC
+    71FF86
+  ]
+  lightColor: 71FF86CC
+  bulletInterval: 18
+  intervalBullets: 1
+  intervalBullet: {
+    type: BasicBulletType
+    speed: 3.4
+    damage: 40
+    lifetime: 90
+    homingPower: 0.12
+    homingRange: 70
+    width: 5.5
+    height: 7
+    trailLength: 7
+    trailWidth: 1.8
+    weaveScale: 11
+    weaveMag: 6.5
+    weaveRandom: true
+    frontColor: eaffea
+    backColor: 71FF86
+    trailColor: 71FF86
+    trailChance: -1
+    trailWidth: 2.2
+    trailLength: 5
+    trailEffect: {
+      type: ParticleEffect
+      particles: 2
+      lifetime: 14
+      length: 2.5
+      cone: 22
+      sizeFrom: 1.6
+      sizeTo: 0.15
+      colorFrom: 71FF86
+      colorTo: 71FF86
+    }
+  }
+}
+}
+liquidCapacity: 60
+ignoreLiquidFullness: false
+rotate: false
+shownPlanets: [
+  izanami
+  ]

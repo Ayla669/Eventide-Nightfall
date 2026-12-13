@@ -1,0 +1,401 @@
+type: ItemTurret
+name: Sparta
+description: WIP
+size: 4
+health: 1200
+armor: 8
+squareSprite: false
+outlineColor: 17181C
+shake: 1.5
+range: 280
+reload: 60
+recoil: 1.2
+recoilTime: 25
+
+targetAir: true
+targetGround: true
+targetUnderBlocks: false
+
+heatRequirement: 30
+maxHeatEfficiency: 1.5
+
+hasPower: true
+consumes: {
+  power: 20
+}
+
+coolant: {
+  type: ConsumeCoolant
+  amount: 0.25
+  allowLiquid: true
+  allowGas: true
+}
+coolantMultiplier: 1.15
+rotateSpeed: 1.4
+chargeSound: none
+shootSound: shootSmite
+loopSound: loopMalign
+loopSoundVolume: 1.5
+ammoUseEffect: casing2
+ammoEjectBack: 5
+ammoPerShot: 15
+maxAmmo: 150
+
+shoot: {
+  type: ShootBarrel
+  shots: 5
+  shotDelay: 5
+  firstShotDelay: 0
+
+  barrels: [
+    -9.6, -8, 0,
+    9.6, -8, 0,
+    -5.3, -6, 0,
+    5.3, -6, 0,
+    0, -4, 0
+  ]
+}
+
+recoils: 5
+
+drawer: {
+  type: DrawTurret
+  basePrefix: ev-bas-a02-base-
+  drawTurret: false
+  top: none
+
+  parts: [
+    {
+      type: RegionPart
+      suffix: -spike1
+      progress: warmup
+      moveY: -15
+      color: FFFFFF00
+      colorTo: FFFFFF
+      under: true
+      outline: true
+    },
+    {
+      type: RegionPart
+      suffix: -spike2
+      progress: warmup
+      moveY: -12
+      moveX: -8
+      color: FFFFFF00
+      colorTo: FFFFFF
+      under: true
+      outline: true
+    },
+    {
+      type: RegionPart
+      suffix: -spike3
+      progress: warmup
+      moveY: -12
+      moveX: 8
+      color: FFFFFF00
+      colorTo: FFFFFF
+      under: true
+      outline: true
+    },
+    {
+      type: RegionPart
+      suffix: -spike2
+      progress: warmup
+      moveY: -14
+      moveX: -4
+      color: FFFFFF00
+      colorTo: FFFFFF
+      under: true
+      outline: true
+    },
+    {
+      type: RegionPart
+      suffix: -spike3
+      progress: warmup
+      moveY: -14
+      moveX: 4
+      color: FFFFFF00
+      colorTo: FFFFFF
+      under: true
+      outline: true
+    },
+    {
+      type: RegionPart
+      suffix: -spike1-heat
+      progress: warmup
+      moveY: -15
+      color: FF660000
+      colorTo: FF660050
+      under: false
+      outline: false
+    },
+    {
+      type: RegionPart
+      suffix: -spike2-heat
+      progress: warmup
+      moveY: -12
+      moveX: -8
+      color: FF660000
+      colorTo: FF660025
+      under: false
+      outline: false
+    },
+    {
+      type: RegionPart
+      suffix: -spike3-heat
+      progress: warmup
+      moveY: -12
+      moveX: 8
+      color: FF660000
+      colorTo: FF660025
+      under: false
+      outline: false
+    },
+    {
+      type: RegionPart
+      suffix: -spike2-heat
+      progress: warmup
+      moveY: -14
+      moveX: -4
+      color: FF660000
+      colorTo: FF660025
+      under: false
+      outline: false
+    },
+    {
+      type: RegionPart
+      suffix: -spike3-heat
+      progress: warmup
+      moveY: -14
+      moveX: 4
+      color: FF660000
+      colorTo: FF660025
+      under: false
+      outline: false
+    },
+    {
+      type: RegionPart
+      suffix: -canon1
+      progress: recoil
+      recoilIndex: 3
+      moveY: -2.2
+      under: true
+      outline: true
+    },
+    {
+      type: RegionPart
+      suffix: -canon2
+      progress: recoil
+      recoilIndex: 2
+      moveY: -2.2
+      under: true
+      outline: true
+    },
+    {
+      type: RegionPart
+      suffix: -canon3
+      progress: recoil
+      recoilIndex: 1
+      moveY: -2.2
+      under: true
+      outline: true
+    },
+    {
+      type: RegionPart
+      suffix: -canon4
+      progress: recoil
+      recoilIndex: 0
+      moveY: -2.2
+      under: true
+      outline: true
+    },
+    {
+      type: RegionPart
+      suffix: -main
+      progress: recoil
+      recoilIndex: 4
+      moveY: -4.8
+      under: true
+      outline: true
+    },
+
+{
+  type: ShapePart
+  progress: warmup
+  color: FFCA9E
+  circle: true
+  hollow: true
+  stroke: 0
+  strokeTo: 1.4
+  radius: 4
+  layer: 110
+  y: -10
+  rotateSpeed: 0.8
+}
+{
+  type: ShapePart
+  progress: warmup
+  color: FFCA9E
+  circle: true
+  hollow: true
+  stroke: 0
+  strokeTo: 1.8
+  radius: 8
+  layer: 110
+  y: -10
+  rotateSpeed: 1.2
+}
+{
+  type: HaloPart
+  progress: warmup
+  color: FFCA9E
+  layer: 110
+  y: -10
+  shapes: 4
+  tri: true
+  triLength: 0
+  triLengthTo: 6
+  radius: 3.5
+  haloRadius: 12
+  haloRotation: 45
+  haloRotateSpeed: -1.2
+}
+{
+  type: HaloPart
+  progress: warmup
+  color: FFCA9E
+  layer: 110
+  y: -10
+  shapes: 4
+  tri: true
+  triLength: 0
+  triLengthTo: 3
+  radius: 3.5
+  haloRadius: 12
+  shapeRotation: 180
+  haloRotation: 45
+  haloRotateSpeed: -1.2
+}
+{
+  type: HaloPart
+  progress: warmup
+  color: FFCA9E
+  layer: 110
+  y: -10
+  shapes: 4
+  tri: true
+  triLength: 0
+  triLengthTo: 4
+  radius: 2.8
+  haloRadius: 8
+  haloRotation: 45
+  haloRotateSpeed: 1.5
+}
+  ]
+}
+
+ammoTypes: {
+  ev-a10-silicon: {
+    type: BasicBulletType
+    speed: 15
+    damage: 25
+    lifetime: 18
+    width: 15
+    height: 15
+    pierce: true
+    pierceCap: 6
+    shootEffect: colorSpark
+    smokeEffect: colorSpark
+    homingPower: 0.11
+    homingRange: 90
+    sprite: eventide-flash
+    frontColor: E8F0FF
+    backColor: 7EB6FF
+    trailColor: 7EB6FF
+    trailWidth: 0.5
+    trailLength: 3
+    trailChance: -1
+    trailEffect: {
+      type: ParticleEffect
+      particles: 2
+      region: eventide-frag
+      lifetime: 8
+      length: 2.5
+      cone: 180
+      sizeFrom: 1.5
+      sizeTo: 0
+      colorFrom: 7EB6FF25
+      colorTo: 7EB6FF75
+    }
+    trailChance: 1.0
+
+    hitEffect: hitBulletBig
+    despawnEffect: hitBulletBig
+  }
+
+  ev-a07-rybek-crystals: {
+    type: BasicBulletType
+    speed: 15
+    damage: 50
+    lifetime: 18
+    width: 15
+    height: 15
+    shootEffect: colorSpark
+    smokeEffect: colorSpark
+    pierce: true
+    pierceCap: 6
+    sprite: eventide-flash
+    status: eventide-ev-status-gamma
+    statusDuration: 45
+
+    splashDamage: 15
+    splashDamageRadius: 25
+    lightning: 3
+    lightningLength: 7
+    lightningDamage: 10
+
+    frontColor: C8FFC8
+    backColor: 32D632
+    trailColor: 32D632
+    trailWidth: 0.5
+    trailLength: 3
+    trailChance: -1
+    trailEffect: {
+      type: ParticleEffect
+      particles: 2
+      region: eventide-radio
+      lifetime: 8
+      length: 2.5
+      cone: 180
+      sizeFrom: 1.5
+      sizeTo: 0
+      colorFrom: 7EB6FF25
+      colorTo: 7EB6FF75
+    }
+    trailChance: 1.0
+
+    hitEffect: hitBulletBig
+    despawnEffect: hitBulletBig
+    intervalBullet: {
+      type: LightningBulletType
+      damage: 25
+      lightningLength: 2
+      lightningLengthRand: 4
+      lightningColor: 32D632
+     }
+     bulletInterval: 5
+  }
+}
+
+category: turret
+research: {
+  parent: ev-trt-a03-welder
+}
+
+requirements: [
+
+]
+
+shownPlanets: [
+  izanami
+]

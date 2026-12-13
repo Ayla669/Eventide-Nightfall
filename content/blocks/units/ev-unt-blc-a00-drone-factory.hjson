@@ -1,0 +1,37 @@
+type: UnitFactory
+name: Drone Factory
+description: Produces radar drones.
+configurable: false
+size: 3
+category: units
+research: {
+  parent: ev-units-factory
+  objectives: [
+    ev-a01-dark-rock
+    ev-a04-iron
+    ev-pow-gen-a00-vaporflow
+  ]
+}
+requirements: [
+  ev-a01-dark-rock/50
+  ev-a04-iron/150
+] 
+plans: [
+  {
+    type: FactoryUnitPlan
+    unit: ev-dr-radar-drone
+    requirements: [
+      ev-a04-iron/50
+      ev-a01-dark-rock/25
+    ]
+    time: 600
+  }
+]
+squareSprite: false
+consumes: {
+  power: 0.1
+}
+researchCost: [
+  ev-a01-dark-rock/150
+  ev-a04-iron/450
+]

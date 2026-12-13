@@ -1,0 +1,107 @@
+type: ConsumeGenerator
+name: Steam Generator
+description: Produces power boilling water.
+size: 3
+health: 330
+category: power
+requirements: [
+  ev-a04-iron/250
+  ev-a01-dark-rock/50
+  ev-a05-lead/150
+]
+
+researchCostMultiplier: 0.5
+research: {
+  parent: ev-pow-con-a01-iron-node
+  objectives: [
+    {
+      type: SectorComplete
+      preset: 19s-02-brood
+    }
+    {
+      type: OnSector
+      preset: 19s-03-thermal-basin
+    }
+  ]
+}
+researchCost: [
+  ev-a04-iron/750
+  ev-a01-dark-rock/150
+  ev-a05-lead/750
+]
+itemDuration: 60
+powerProduction: 10
+generateEffectRange: 0
+
+outlineRadius: 0
+
+generateEffect: {
+  type: RadialEffect
+  amount: 8
+  rotationSpacing: 45
+  lengthOffset: 7
+  rotationOffset: 0
+  effect: {
+    type: ParticleEffect
+    particles: 6
+    lifetime: 180
+    length: 18
+    baseLength: 2
+    cone: 12
+    sizeFrom: 2.2
+    sizeTo: 0.4
+    sizeInterp: pow3Out
+    colorFrom: bbbbbb88
+    colorTo: 66666600
+    colorInterp: pow2Out
+    layer: 80
+    useRotation: false
+    baseRotation: 90
+    region: circle
+  }
+}
+
+ambientSound: loopExtract
+ambientSoundVolume: 0.01
+squareSprite: false
+drawer: {
+  type: DrawMulti
+  drawers: [
+    {
+      type: DrawRegion
+      suffix: -bottom
+    }
+    {
+      type: DrawPlasma
+    }
+    {
+      type: DrawCrucibleFlame
+    }
+    {
+      type: DrawFrames
+      frames: 9
+      sine: true
+      interval: 4
+    }
+    {
+      type: DrawDefault
+    }
+    {
+      type: DrawGlowRegion
+      suffix: -top
+      blending: additive
+      color: d76a6a80
+    }
+   ]
+  }
+
+consumes: {
+  itemFlammable: {}
+  liquid: ev-liq-01-contamined-water/0.3
+}
+hasLiquids: true
+liquidCapacity: 30
+
+shownPlanets: [
+izanami
+]

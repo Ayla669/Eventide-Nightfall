@@ -1,0 +1,324 @@
+type: ItemTurret
+predictTarget: false
+name: Nukaton
+description: Launches extremely powerful guided missiles.
+size: 4
+squareSprite: false
+health: 1500
+armor: 10
+
+hasPower: true
+consumes: {
+  power: 25
+}
+
+coolant: {
+  type: ConsumeCoolant
+  allowGas: true
+  allowLiquid: true
+  amount: 0.2
+}
+
+coolantMultiplier: 1
+
+shootSound: shootScathe
+
+requirements: [
+  ev-a04-iron/675
+  ev-a06-gold/300
+  ev-a07-rybek-crystals/300
+  ev-a10-silicon/150
+  ev-a09-graphite/75
+]
+
+researchCost: [
+  ev-a04-iron/2025
+  ev-a06-gold/900
+  ev-a07-rybek-crystals/900
+  ev-a10-silicon/450
+  ev-a09-graphite/225
+]
+
+research: {
+  parent: ev-trt-a03-welder
+  objectives: [
+    ev-trt-a03-welder
+    ev-a07-rybek-crystals
+    ev-a06-gold
+  ]
+}
+
+category: turret
+recoil: 1.5
+outlineColor: 17181C
+
+targetAir: false
+targetUnderBlocks: false
+targetGround: true
+
+shootCone: 1
+rotateSpeed: 0.75
+minWarmup: 0.20
+newTargetInterval: 60
+unitSort: strongest
+shootWarmupSpeed: 0.02
+reload: 400
+chargeTime: 200
+
+shoot: {
+  firstShotDelay: 200
+  shots: 4
+  shotDelay: 30
+}
+
+range: 320
+shootY: 0
+shake: 4
+
+ammoPerShot: 40
+maxAmmo: 80
+
+ammoTypes: {
+  ev-a10-silicon: {
+    type: BulletType
+    instantDisappear: true
+    spawnUnit: ev-trt-a04-nukaton-silicon-homing
+    chargeEffect: {
+    type: MultiEffect
+    effects: [
+    {
+      type: WaveEffect
+      sizeFrom: 18
+      sizeTo: 1
+      strokeFrom: 2.5
+      strokeTo: 0
+      colorFrom: 9EDCFF50
+      colorTo: 9EDCFF00
+      lifetime: 30
+    }
+    {
+      type: ParticleEffect
+      particles: 6
+      lifetime: 200
+      length: 16
+      sizeFrom: 1.8
+      sizeTo: 0
+      colorFrom: 9EDCFF25
+      colorTo: 9EDCFF00
+      cone: 360
+    }
+  ]
+}
+  }
+
+  ev-a11-dark-glass: {
+    type: BulletType
+    instantDisappear: true
+    spawnUnit: ev-trt-a04-nukaton-glass-frag
+    chargeEffect: {
+    type: MultiEffect
+    effects: [
+    {
+      type: WaveEffect
+      sizeFrom: 18
+      sizeTo: 1
+      strokeFrom: 2.5
+      strokeTo: 0
+      colorFrom: DFFFFF50
+      colorTo: DFFFFF00
+      lifetime: 30
+    }
+    {
+      type: ParticleEffect
+      particles: 6
+      lifetime: 200
+      length: 16
+      sizeFrom: 1.8
+      sizeTo: 0
+      colorFrom: DFFFFF25
+      colorTo: DFFFFF00
+      cone: 360
+    }
+  ]
+}
+  }
+
+  ev-a07-rybek-crystals: {
+    type: BulletType
+    instantDisappear: true
+    spawnUnit: ev-trt-a04-nukaton-rybek-nuke
+    chargeEffect: {
+    type: MultiEffect
+    effects: [
+    {
+      type: WaveEffect
+      sizeFrom: 18
+      sizeTo: 1
+      strokeFrom: 2.5
+      strokeTo: 0
+      colorFrom: 32D63250
+      colorTo: 32D63200
+      lifetime: 30
+    }
+    {
+      type: ParticleEffect
+      particles: 6
+      lifetime: 280
+      length: 16
+      sizeFrom: 1.8
+      sizeTo: 0
+      colorFrom: 32D63225
+      colorTo: 32D63200
+      cone: 360
+    }
+  ]
+}
+  }
+}
+
+drawer: {
+  type: drawTurret
+  basePrefix: ev-bas-a02-base-
+  drawTurret: false
+  top: none
+
+  ammoParts: {
+    ev-a10-silicon: [
+      {
+        type: RegionPart
+        suffix: -missile-silicon
+        y: -1
+        layerOffset: -0.3
+        under: false
+        outline: true
+
+        progress: {
+          type: reload
+          interp: pow2In
+        }
+
+        colorTo: ffffff00
+        color: ffffffff
+
+        moves: [
+          {
+            type: PartMove
+            progress: warmup
+            y: 1
+          }
+        ]
+      }
+    ]
+
+    ev-a11-dark-glass: [
+      {
+        type: RegionPart
+        suffix: -missile-glass
+        y: -1
+        layerOffset: -0.3
+        under: false
+        outline: true
+        progress: {
+          type: reload
+          interp: pow2In
+        }
+
+        colorTo: ffffff00
+        color: ffffffff
+
+        moves: [
+          {
+            type: PartMove
+            progress: warmup
+            y: 1
+          }
+        ]
+      }
+    ]
+
+    ev-a07-rybek-crystals: [
+      {
+        type: RegionPart
+        suffix: -missile-rybek
+        y: -1
+        layerOffset: -0.3
+        under: false
+        outline: true
+        progress: {
+          type: reload
+          interp: pow2In
+        }
+
+        colorTo: ffffff00
+        color: ffffffff
+
+        moves: [
+          {
+            type: PartMove
+            progress: warmup
+            y: 1
+          }
+        ]
+      }
+    ]
+  }
+  
+  parts: [
+  
+    {
+      type: RegionPart
+      mirror: false
+      suffix: -tank
+      under: true
+      outline: true
+      progress: warmup
+      moveX: 0
+      moveY: 1
+    }
+    {
+      type: RegionPart
+      mirror: false
+      suffix: -back1
+      under: true
+      outline: true
+      progress: warmup
+      moveX: 1
+      moveY: 1
+    }
+    {
+      type: RegionPart
+      mirror: false
+      suffix: -back2
+      under: true
+      outline: true
+      progress: warmup
+      moveX: -1
+      moveY: 1
+    }
+    {
+      type: RegionPart
+      mirror: false
+      suffix: -wing1
+      moveRot: 10
+      x: -8.15
+      y: 1.35
+      under: true
+      progress: warmup
+    },
+    {
+      type: RegionPart
+      mirror: false
+      suffix: -wing2
+      moveRot: -10
+      x: 8.15
+      y: 1.35
+      under: true
+      progress: warmup
+    },
+  ]
+}
+
+shownPlanets: [izanami
+]
+
+rotate: false

@@ -1,0 +1,25 @@
+type: WallCrafter
+name: Rupture
+description: It breaks down dark rock walls, releasing small pieces that can be used.
+size: 3
+category: production
+requirements: [
+  ev-a04-iron/80
+  ev-a01-dark-rock/40
+]
+consumes: {
+  power: 0.05
+}
+drillTime: 60
+output: ev-a01-dark-rock
+attribute: dark-rock
+ambientSound: loopDrill
+ambientSoundVolume: 0.08
+research: {
+parent: ev-drills
+}
+squareSprite: false
+researchCost: [
+  ev-a04-iron/240
+  ev-a01-dark-rock/120
+]

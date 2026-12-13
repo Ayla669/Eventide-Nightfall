@@ -1,0 +1,12 @@
+type: ItemTurret
+name: Teste
+description: Rapidly blasts bullets at enemies.
+
+size: 1
+squareSprite: false
+health: 300
+
+range: 160
+
+reload: 300
+outlineColor: 17181C

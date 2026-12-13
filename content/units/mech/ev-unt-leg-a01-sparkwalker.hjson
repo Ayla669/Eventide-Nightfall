@@ -1,0 +1,134 @@
+type: legs
+fogRadius: 35
+legCount: 4
+legLength: 14
+lockLegBase: true
+legContinuousMove: true
+legExtension: -3
+legBaseOffset: 5
+legMaxLength: 1.1
+legMinLength: 0.2
+legLengthScl: 0.95
+legForwardScl: 0.7
+legMoveSpace: 1
+legSpeed: 0.17
+faceTarget: true
+stepSound: walkerStepTiny
+hovering: true
+groundLayer: 60
+name: Sparkwalker
+description: Fast and light, but with low health and short range, though with high damage.
+health: 350
+armor: 5
+speed: 1.5
+hitSize: 6
+isEnemy: false
+alwaysUnlocked: false
+outlineColor: 17181C
+abilities: [
+  {
+    type: SuppressionFieldAbility
+    active: false
+    under: true
+    top: false
+    orbRadius: 0.1
+    particleSize: 0.1
+    particles: 4
+    y: 0
+    color: 69C976
+    particleColor: 5AFA70
+    effectColor: 69C976
+  }
+]
+weapons: [
+   {
+    x: 0
+    y: 0
+    reload: 30
+    mirror: false
+    alternate: false
+    rotate: false
+    shootCone: 360
+    recoil: 0
+    parts: [
+      {
+        type: RegionPart
+        name: "eventide-ev-unt-leg-a01-sparkwalker-launcher"
+        outline: true
+        moveX: 0
+        moveY: -2.6
+        // moveRot: 45
+        color: ffffff00
+        colorTo: ffffff
+        layerOffset: -3
+        progress: {
+          type: warmup
+          op: curve
+          interp: pow2
+        }
+      }
+    ]
+    ejectEffect: none
+    shootSound: shootMissiles
+    shootSoundVolume: 1
+    baseRotation: 0
+    top: false
+    layerOffset: -0.001
+    shootStatus: slow
+    shoot: {
+      type: ShootBarrel
+      firstShotDelay: 30
+      shots: 3
+      shotDelay: 5
+      barrels: [
+        -2, -11, 140,
+        0, -11, 180,
+        2, -11, 220
+        ]
+      }
+    bullet: {
+      type: MissileBulletType
+      keepVelocity: true
+      collidesAir: true
+      trailChance: -1
+      trailInterval: 10
+      trailLength: 8
+      trailWidth: 1
+      speed: 6
+      splashDamage: 25
+      splashDamageRadius: 12
+      lifetime: 60
+      trailColor: D1EFFF
+      hitEffect: explosion
+      hitColor: D1EFFF
+      backColor: 87D4C8
+      frontColor: D1EFFF
+      damage: 50
+      pierce: true
+      pierceCap: 2
+      homingPower: 6
+      homingRange: 60
+      width: 5
+      height: 7
+      despawnSound: explosion
+      shootEffect: sparkShoot
+      smokeEffect: shootBigSmoke
+      hitColor: D1EFFF
+      backColor: D1EFFF
+      frontColor: D1EFFF
+    }
+  }
+]
+research: {
+  parent: ev-units
+  objectives: [
+    ev-unt-blc-a05-spark-foundry
+    ev-unt-blc-a03-assembly-plant
+    ev-reinforcement-alloy
+    ev-power-cell
+    ev-pocket-welder
+  ]
+}
+researchCost: [
+]
+databaseTag: spark-unit

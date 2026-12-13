@@ -1,0 +1,36 @@
+type: BeamNode
+name: Iron Node
+health: 40
+fogRadius: 2
+range: 6
+size: 1
+squareSprite: false
+category: power
+hasPower: true
+consumesPower: true
+outputsPower: true
+
+consumes: {
+  power: 0.34
+}
+requirements: [
+  ev-a04-iron/13
+  ev-a01-dark-rock/8
+]
+
+researchCostMultiplier: 0.5
+research: {
+  parent: ev-power
+  objectives: [
+    ev-a04-iron
+    ev-a01-dark-rock
+  ]
+}
+researchCost: [
+  ev-a04-iron/39
+  ev-a01-dark-rock/24
+]
+laserColor1: ABFCFFFF
+laserColor2: 7FFAFFFF
+
+outlineRadius: 0

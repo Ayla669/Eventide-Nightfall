@@ -1,0 +1,6 @@
+type: StaticWall
+name: Dark Rock Wall
+variants: 2
+attributes: {
+  dark-rock: 1
+}

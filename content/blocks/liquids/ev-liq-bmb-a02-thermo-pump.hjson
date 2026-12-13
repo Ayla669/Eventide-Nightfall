@@ -1,0 +1,52 @@
+type: Pump
+name: Thermo Pump
+description: Slowly pumps liquids.
+size: 2
+category: liquid
+squareSprite: false
+consumes: {
+  liquids: [
+  ev-gas-01-thermogen/0.2
+  ]
+}
+research: {
+  parent: ev-liquid-distribution
+  objectives: [
+    {
+      type: SectorComplete
+      preset: 19s-02-brood
+    }
+    {
+      type: OnSector
+      preset: 19s-03-thermal-basin
+    }
+  ]
+}
+requirements: [
+  ev-a01-dark-rock/25
+  ev-a04-iron/75
+]
+pumpAmount: 0.2
+researchCost: [
+   ev-a01-dark-rock/75
+   ev-a04-iron/210
+]
+drawer: {
+  type: DrawMulti
+  drawers: [
+    {
+      type: DrawRegion
+      suffix: -bottom
+    }
+    {
+      type: DrawPumpLiquid
+    }
+    {
+      type: DrawDefault
+    }
+  ]
+}
+liquidCapacity: 180
+shownPlanets: [
+izanami
+]

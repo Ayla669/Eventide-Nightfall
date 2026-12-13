@@ -1,0 +1,53 @@
+type: Pump
+name: Dark Pump
+description: Slowly pumps liquids.
+size: 1
+category: liquid
+squareSprite: false
+research: {
+  parent: ev-liquid-distribution
+  objectives: [
+    {
+      type: SectorComplete
+      preset: 19s-02-brood
+    }
+    {
+      type: OnSector
+      preset: 19s-03-thermal-basin
+    }
+  ]
+}
+requirements: [
+  ev-a01-dark-rock/25
+  ev-a04-iron/13
+]
+pumpAmount: 0.1
+researchCost: [
+   ev-a01-dark-rock/75
+   ev-a04-iron/39
+]
+drawer: {
+  type: DrawMulti
+  drawers: [
+    {
+      type: DrawRegion
+      suffix: -bottom
+    }
+    {
+      type: DrawPumpLiquid
+    }
+    {
+      type: DrawRegion
+      suffix: -top
+      spinSprite: false
+      rotateSpeed: 6
+    }
+    {
+      type: DrawDefault
+    }
+  ]
+}
+liquidCapacity: 60
+shownPlanets: [
+izanami
+]

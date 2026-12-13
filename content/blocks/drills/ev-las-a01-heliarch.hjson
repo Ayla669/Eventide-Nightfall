@@ -1,0 +1,39 @@
+type: beamDrill
+name: Heliarch
+description: Extracts ores from cracks in the rocks using lasers.
+health: 250
+range: 6
+tier: 3
+size: 3
+optionalBoostIntensity: 2
+drillTime: 180
+ambientSound: loopMineBeam
+ambientSoundVolume: 0.06
+hasLiquids: true
+consumes: {
+  power: 0.1
+  liquids: {
+    liquids: [
+      ev-gas-01-thermogen/0.2
+    ]
+    optional: true
+    booster: true
+  }
+}
+liquidCapacity: 30
+itemCapacity: 30
+fogRadius: 8
+category: production
+research: {
+parent: ev-drills
+}
+
+requirements: [
+  ev-a04-iron/80
+  ev-a01-dark-rock/40
+]
+
+researchCost: [
+  ev-a04-iron/240
+  ev-a01-dark-rock/120
+]

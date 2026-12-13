@@ -1,0 +1,79 @@
+type: mech
+name: Dark Automaton
+description: A basic automaton, heavy and slow, but resilient, equipped with two small gears and thick armor, it is capable of engaging enemies head-on.
+speed: 0.5
+flying: false
+health: 1000
+fogRadius: 35
+armor: 15
+hitSize: 10
+outlineColor: 17181C
+mechLegColor: 44413c
+stepSound: mechStepSmall
+stepSoundVolume: 0.35
+
+  weapons: [
+    {
+    parts: [
+      {
+        type: RegionPart
+        suffix: -glow
+        blending: additive
+        colorTo: FF3B0080
+        color: FF3B0000
+        outline: false
+        mirror: true
+      }
+    ]
+      top: false
+      ejectEffect: casing1
+      x: -7.5
+      y: 0
+      name: ev-unt-weapon-redshift
+      recoil: 2
+      shootCone: 45
+        reload: 15
+        rotate: false
+        mirror: true
+        alternate: true
+        shootSound: ev-gear-shoot
+        shootSoundVolume: 0.7
+        bullet: {
+          type: ExplosiveBulletType
+          shootEffect: shootSmall
+          smokeEffect: shootSmallSmoke
+          sprite: eventide-plasmaBall
+          trailChance: -1
+          trailInterval: 10
+          trailLength: 8
+          trailWidth: 1
+          speed: 6
+          splashDamage: 40
+          splashDamageRadius: 24
+          lifetime: 60
+          trailColor: FF8432
+          hitEffect: explosion
+          hitColor: FF8432
+          backColor: 87D4C8
+          frontColor: FFFFFF
+          damage: 80
+          pierce: true
+          pierceCap: 2
+          width: 6
+          height: 12
+        }
+    }
+]
+
+research: {
+  parent: ev-units
+  objectives: [
+    ev-unt-blc-a04-automaton-foundry
+    ev-unt-blc-a03-assembly-plant
+    ev-reinforcement-alloy
+    ev-small-gear
+  ]
+}
+researchCost: [
+]
+databaseTag: automaton-unit

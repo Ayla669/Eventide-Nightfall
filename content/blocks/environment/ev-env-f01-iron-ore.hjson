@@ -1,0 +1,5 @@
+type: oreBlock
+name: Iron
+variants: 3
+wallOre: true
+itemDrop: ev-a04-iron
