@@ -1,7 +1,7 @@
 type: BeamNode
 name: Iron Node
 health: 40
-fogRadius: 2
+fogRadius: 3
 range: 6
 size: 1
 squareSprite: false

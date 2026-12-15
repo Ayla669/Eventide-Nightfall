@@ -3,9 +3,10 @@ name: Dark Automaton
 description: A basic automaton, heavy and slow, but resilient, equipped with two small gears and thick armor, it is capable of engaging enemies head-on.
 speed: 0.5
 flying: false
-health: 1000
-fogRadius: 35
-armor: 15
+health: 500
+fogRadius: 20
+armor: 8
+maxRange: 160
 hitSize: 10
 outlineColor: 17181C
 mechLegColor: 44413c
@@ -48,15 +49,15 @@ stepSoundVolume: 0.35
           trailLength: 8
           trailWidth: 1
           speed: 6
-          splashDamage: 40
-          splashDamageRadius: 24
-          lifetime: 60
+          splashDamage: 30
+          splashDamageRadius: 20
+          lifetime: 26
           trailColor: FF8432
           hitEffect: explosion
           hitColor: FF8432
           backColor: 87D4C8
           frontColor: FFFFFF
-          damage: 80
+          damage: 60
           pierce: true
           pierceCap: 2
           width: 6

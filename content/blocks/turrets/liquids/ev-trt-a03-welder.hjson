@@ -2,7 +2,7 @@ type: ContinuousLiquidTurret
 name: Welder
 description: Fires a dual beam—energized and heated with slag.
 size: 3
-heatRequirement: 6
+heatRequirement: 10
 maxHeatEfficiency: 1.5
 category: turret
 liquidConsumed: 0.1

@@ -1,0 +1,22 @@
+squareSprite: false
+type: Drill
+health: 250
+name: Mechanical Excavator
+description: WIP
+category: production
+size: 2
+drillTime: 480
+tier: 1
+hardnessDrillMultiplier: 0
+
+consumes: {
+  liquid: {
+    liquid: ev-liq-01-contamined-water
+    amount: 0.1
+    booster: true
+    optional: true
+  }
+}
+
+requirements: [
+]

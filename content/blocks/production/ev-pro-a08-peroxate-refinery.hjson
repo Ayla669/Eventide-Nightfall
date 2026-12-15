@@ -2,7 +2,7 @@ type: HeatCrafter
 name: Peroxate Refinery
 description: It electrifies and heats the mycelial exudate to extremely high temperatures in order to purify it, transforming it into peroxate, a substance so energetic that it corrodes most materials.
 size: 4
-heatRequirement: 35
+heatRequirement: 30
 liquidCapacity: 30
 craftTime: 600
 squareSprite: false

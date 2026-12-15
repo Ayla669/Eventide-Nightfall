@@ -7,14 +7,14 @@ ev-status-contamined
 ]
 fogRadius: 0
 health: 500
-armor: 25
+armor: 3
 speed: 1.5
 hitSize: 12
 template: ErekirUnitType
 coreUnitDock: true
 controller: BuilderAI
-coreFleeRange: 200
-range: 200
+// coreFleeRange: 200
+range: 240
 maxRange: 240
 commands: [move, mine, repair, rebuild, assist
 ]
@@ -80,7 +80,7 @@ weapons: [
     shootSound: shootMissileShort
     shootSoundVolume: 1.45
     buildingDamageMultiplier: 0.01
-    maxRange: 5
+    
     under: false
     top: true
     parentizeEffects: true
@@ -103,7 +103,7 @@ weapons: [
       speed: 4
       damage: 60
       lifetime: 80
-      maxRange: 5
+      
       layer: 120
       trailLayer: 120
       shootEffect: shootSmall
@@ -141,7 +141,7 @@ weapons: [
     shootSoundVolume: 1.45
     buildingDamageMultiplier: 0.01
     knockback: 6
-    maxRange: 5
+    
     under: false
     targetBuildings: false
     targetUnits: true
@@ -195,12 +195,12 @@ weapons: [
       type: BasicBulletType
       sprite: eventide-plasmaBall
       speed: 10
-      damage: 150
+      damage: 180
       recoil: 9
       lifetime: 80
-      maxRange: 5
+      
       layerOffset: 900
-      knockback: 0.5
+      knockback: 2
       
       shootEffect: shootSmall
       smokeEffect: shootSmallSmoke
@@ -214,8 +214,8 @@ weapons: [
       trailEffect: dynamicSpikes
       trailChance: -1
       trailInterval: 6
-      splashDamage: 250
-      splashDamageRadius: 10
+      splashDamage: 60
+      splashDamageRadius: 40
       healPercent: 50
       trailLength: 30
       trailWidth: 2

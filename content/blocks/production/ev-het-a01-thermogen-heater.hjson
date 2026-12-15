@@ -2,7 +2,7 @@ type: HeatProducer
 name: Thermogen Heater
 description: Concentrates the heat from the thermogen in one direction to heat up machines that require heat.
 size: 2
-heatOutput: 9
+heatOutput: 3
 craftTime: 60
 squareSprite: false
 drawer: {

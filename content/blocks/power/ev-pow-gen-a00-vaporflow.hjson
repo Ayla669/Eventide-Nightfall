@@ -3,7 +3,7 @@ name: Vaporflow
 description: Generates a bit of power when placed on top of vents.
 size: 3
 health: 250
-fogRadius: 3
+fogRadius: 8
 attribute: steam
 displayEfficiencyScale: 0.1111111111111111
 displayEfficiency: false

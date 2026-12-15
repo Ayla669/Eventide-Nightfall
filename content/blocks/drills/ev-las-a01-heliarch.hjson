@@ -3,7 +3,7 @@ name: Heliarch
 description: Extracts ores from cracks in the rocks using lasers.
 health: 250
 range: 6
-tier: 3
+tier: 2
 size: 3
 optionalBoostIntensity: 2
 drillTime: 180

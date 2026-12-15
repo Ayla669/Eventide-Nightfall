@@ -1,7 +1,7 @@
 type: BeamNode
 name: Rybek Node
 health: 40
-fogRadius: 2
+fogRadius: 3
 range: 12
 size: 1
 squareSprite: false

@@ -1,6 +1,6 @@
 name: Charcoal
 description: "Charcoal formed from the incinerated plant life on the surface of Izanami."
-hardness: 1
+hardness: 2
 flammability: 1.2
 cost: 0.5
 alwaysUnlocked: false

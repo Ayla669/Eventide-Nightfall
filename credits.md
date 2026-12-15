@@ -26,20 +26,22 @@ Sprite Artists
 
 Music
 
-- "boss1.ogg" — Voices of the Void OST: Your Fault
+Music
+
+- "boss1.ogg" — Destiny OST: Last Stand
 - "boss2.ogg" — Voices of the Void OST: Accursed Forest
 - "editor.ogg" — AM2R OST: Item Room
-- "fine.ogg" — AM2R OST: Phazonsyntesis
-- "game1.ogg" — Voices of the Void: Main Theme
-- "game2.ogg" — Voices of the Void: New OST — Morning 2
-- "game3.ogg" — Voices of the Void: New OST — Noon 2
-- "game4.ogg" — Voices of the Void OST: Forlorn and Forgotten
-- "game5.ogg" — Voices of the Void: New OST — Night 2
-- "game6.ogg" — Voices of the Void OST: Morning
-- "game7.ogg" — Voices of the Void OST: Mars Is Staring 2
-- "game8.ogg" — Voices of the Void OST: Galaxy Echoes
-- "game9.ogg" — Voices of the Void OST: Lost and Found
-- "launch.ogg" — Voices of the Void OST: The Evil Consumes
+- "fine.ogg" — No Man's Sky OST: Hypersleep
+- "game1.ogg" — Rain World OST: Pictures of the Past
+- "game2.ogg" — Dead Space OST: Entering Zero G
+- "game3.ogg" — Rain World OST: Garbage Worms
+- "game4.ogg" — Alien: Isolation OST: Ripley's Theme
+- "game5.ogg" — Mass Effect OST: Saren
+- "game6.ogg" — Mass Effect OST: Love Theme
+- "game7.ogg" — Mass Effect OST: The Normandy
+- "game8.ogg" — Outer Wilds OST: Castaways
+- "game9.ogg" — Outer Wilds OST: The Sun Station
+- "launch.ogg" — Mass Effect OST: Uncharted Worlds
 - "menu.ogg" — Alive by Capibi
 
 ---

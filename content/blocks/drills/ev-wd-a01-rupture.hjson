@@ -2,6 +2,7 @@ type: WallCrafter
 name: Rupture
 description: It breaks down dark rock walls, releasing small pieces that can be used.
 size: 3
+fogRadius: 8
 category: production
 requirements: [
   ev-a04-iron/80

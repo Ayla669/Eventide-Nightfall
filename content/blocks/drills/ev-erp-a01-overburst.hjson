@@ -1,0 +1,60 @@
+type: BurstDrill
+name: Overburst
+description: WIP
+size: 3
+health: 500
+category: production
+drillMultipliers: {
+  ev-a02-dark-soil: 1.1
+  ev-a03-dark-sand: 1.2
+}
+hasLiquids: true
+drillTime: 720
+drillEffect: {
+  type: MultiEffect
+  effects: [
+    mineImpact
+    drillSteam
+    {
+      type: WrapEffect
+      effect: dynamicSpikes
+      color: ABFFFF75
+      length: 1
+      rotation: 30
+      sizeFrom: 0.2
+      sizeTo: 0.1
+    }
+    {
+      type: WrapEffect
+      effect: mineImpactWave
+      length: 1
+      color: ABFFFF75
+      rotation: 45
+      sizeFrom: 0.2
+      sizeTo: 0.1
+    }
+  ]
+}
+tier: 2
+shake: 4
+arrows: 1
+squareSprite: false
+fogRadius: 8
+itemCapacity: 40
+researchCost: [
+]
+consumes: {
+  liquid: ev-liq-01-contamined-water/0.2
+  power: 0.15
+  liquids: {
+    liquids: [
+      ev-gas-01-thermogen/0.4
+    ]
+    optional: true
+    booster: true
+  }
+}
+liquidBoostIntensity: 2
+liquidCapacity: 30
+requirements: [
+]

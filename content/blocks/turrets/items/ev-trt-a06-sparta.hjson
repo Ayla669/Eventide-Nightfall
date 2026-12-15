@@ -16,7 +16,7 @@ targetAir: true
 targetGround: true
 targetUnderBlocks: false
 
-heatRequirement: 30
+heatRequirement: 20
 maxHeatEfficiency: 1.5
 
 hasPower: true

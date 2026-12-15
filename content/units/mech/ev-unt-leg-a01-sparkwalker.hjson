@@ -1,5 +1,5 @@
 type: legs
-fogRadius: 35
+fogRadius: 25
 legCount: 4
 legLength: 14
 lockLegBase: true
@@ -12,14 +12,15 @@ legLengthScl: 0.95
 legForwardScl: 0.7
 legMoveSpace: 1
 legSpeed: 0.17
+maxRange: 200
 faceTarget: true
 stepSound: walkerStepTiny
 hovering: true
 groundLayer: 60
 name: Sparkwalker
 description: Fast and light, but with low health and short range, though with high damage.
-health: 350
-armor: 5
+health: 250
+armor: 3
 speed: 1.5
 hitSize: 6
 isEnemy: false
@@ -95,15 +96,15 @@ weapons: [
       trailLength: 8
       trailWidth: 1
       speed: 6
-      splashDamage: 25
-      splashDamageRadius: 12
-      lifetime: 60
+      splashDamage: 15
+      splashDamageRadius: 20
+      lifetime: 33
       trailColor: D1EFFF
       hitEffect: explosion
       hitColor: D1EFFF
       backColor: 87D4C8
       frontColor: D1EFFF
-      damage: 50
+      damage: 30
       pierce: true
       pierceCap: 2
       homingPower: 6
