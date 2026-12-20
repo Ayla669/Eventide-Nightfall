@@ -1,0 +1,58 @@
+type: AttributeCrafter
+attribute: contaminedwater
+name: Hydropulser
+description: WIP
+size: 3
+shake: 2
+hasLiquids: true
+squareSprite: false
+hasPower: true
+consumes: {
+  power: 0.2
+}
+outputLiquid: ev-liq-01-contamined-water/0.1
+displayEfficiencyScale: 1
+baseEfficiency: 0
+displayEfficiency: true
+minEfficiency: 0.1
+squareSprite: false
+category: liquid
+requirements: [
+]
+research: {
+}
+researchCost: [
+]
+
+drawer: {
+  type: DrawMulti
+  drawers: [
+    {
+      type: DrawRegion
+      suffix: -bottom
+    }
+    {
+      type: DrawLiquidTile
+      drawLiquid: ev-liq-01-contamined-water
+      padLeft: 5
+      padRight: 5
+      padTop: 5
+      padBottom: 5
+    }
+    {
+      type: DrawRegion
+      suffix: -spinner
+      spinSprite: true
+      rotateSpeed: 3
+    }
+    {
+      type: DrawDefault
+    }
+  ]
+}
+ambientSound: loopHum
+ambientSoundVolume: 0.05
+liquidCapacity: 30
+shownPlanets: [
+izanami
+]

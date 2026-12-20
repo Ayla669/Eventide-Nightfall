@@ -2,3 +2,6 @@ type: Floor
 name: Blue Snow with ice
 variants: 3
 speedMultiplier: 0.25
+attributes: {
+  contaminedwater: 0.09
+}

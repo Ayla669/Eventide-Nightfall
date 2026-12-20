@@ -5,6 +5,7 @@ health: 250
 range: 6
 tier: 2
 size: 3
+squareSprite: false
 optionalBoostIntensity: 2
 drillTime: 180
 ambientSound: loopMineBeam

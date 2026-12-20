@@ -1,0 +1,37 @@
+type: beamDrill
+name: Focalizer
+description: WIP
+health: 500
+range: 9
+tier: 3
+size: 4
+squareSprite: false
+optionalBoostIntensity: 2
+drillTime: 60
+ambientSound: loopMineBeam
+ambientSoundVolume: 0.06
+hasLiquids: true
+consumes: {
+  liquid: ev-gas-01-thermogen/0.2
+  power: 1
+  liquids: {
+    liquids: [
+      ev-liq-06-liquid-peroxate/0.1
+    ]
+    optional: true
+    booster: true
+  }
+}
+liquidCapacity: 30
+itemCapacity: 30
+fogRadius: 12
+category: production
+research: {
+parent: ev-drills
+}
+
+requirements: [
+]
+
+researchCost: [
+]
