@@ -1,7 +1,7 @@
 type: AttributeCrafter
 attribute: contaminedwater
 name: Hydropulser
-description: WIP
+description: It extracts water from the soil; the moister the soil, the more water can be extracted.
 size: 3
 shake: 2
 hasLiquids: true
@@ -18,10 +18,8 @@ minEfficiency: 0.1
 squareSprite: false
 category: liquid
 requirements: [
-]
-research: {
-}
-researchCost: [
+ ev-a04-iron/60
+ ev-a05-lead/30
 ]
 
 drawer: {

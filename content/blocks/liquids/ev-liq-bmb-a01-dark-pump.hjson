@@ -18,8 +18,8 @@ research: {
   ]
 }
 requirements: [
-  ev-a01-dark-rock/25
-  ev-a04-iron/13
+  ev-a04-iron/25
+  ev-a01-dark-rock/15
 ]
 pumpAmount: 0.1
 researchCost: [

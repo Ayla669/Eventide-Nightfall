@@ -1,6 +1,6 @@
 type: ItemTurret
 name: Sparta
-description: WIP
+description: A very powerful tower, which requires energy and heat to function correctly, fires high-speed armor-piercing projectiles that pass through multiple enemies.
 size: 4
 health: 1200
 armor: 8
@@ -393,7 +393,11 @@ research: {
 }
 
 requirements: [
-
+  ev-a05-lead/600
+  ev-a04-iron/450
+  ev-a10-silicon/300
+  ev-a09-graphite/150
+  ev-a06-gold/50
 ]
 
 shownPlanets: [

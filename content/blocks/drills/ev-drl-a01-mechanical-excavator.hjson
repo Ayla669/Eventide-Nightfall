@@ -2,7 +2,7 @@ squareSprite: false
 type: Drill
 health: 250
 name: Mechanical Excavator
-description: WIP
+description: A simple drill capable of extracting the soft soil.
 category: production
 size: 2
 drillTime: 480
@@ -19,4 +19,6 @@ consumes: {
 }
 
 requirements: [
+ ev-a04-iron/40
+ ev-a01-dark-rock/20
 ]

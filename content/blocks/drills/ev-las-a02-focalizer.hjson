@@ -1,6 +1,6 @@
 type: beamDrill
 name: Focalizer
-description: WIP
+description: Uses high-energy, heated lasers to extract tough minerals from rocks.
 health: 500
 range: 9
 tier: 3
@@ -31,6 +31,9 @@ parent: ev-drills
 }
 
 requirements: [
+ ev-a04-iron/140
+ ev-a01-dark-rock/80
+ ev-a05-lead/60
 ]
 
 researchCost: [

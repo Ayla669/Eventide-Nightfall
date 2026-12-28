@@ -1,6 +1,6 @@
 type: BurstDrill
 name: Overburst
-description: WIP
+description: A powerful drill that uses controlled explosions in the ground to extract visible resources.
 size: 3
 health: 500
 category: production
@@ -57,4 +57,7 @@ consumes: {
 liquidBoostIntensity: 2
 liquidCapacity: 30
 requirements: [
+ ev-a04-iron/120
+ ev-a01-dark-rock/60
+ ev-a05-lead/40
 ]
