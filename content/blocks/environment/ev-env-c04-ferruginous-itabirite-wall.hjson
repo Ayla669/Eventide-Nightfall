@@ -1,0 +1,4 @@
+name: Ferruginous Itabarite Wall
+type: StaticWall
+itemDrop: ev-a04-iron
+variants: 3
