@@ -1,3 +1,6 @@
 type: StaticWall
 name: Hardened Dark Rock Wall
 variants: 3
+attributes: {
+  dark-rock: 0.25
+}

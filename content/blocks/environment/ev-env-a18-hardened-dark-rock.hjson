@@ -1,3 +1,6 @@
 type: Floor
 name: Hardened Dark Rock
-variants: 3
+variants: 4
+attributes: {
+  contaminedwater: 0.01
+}
